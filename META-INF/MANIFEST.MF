@@ -1,3 +1,3 @@
 Manifest-Version: 1.0
-Implementation-Title: Glance Contrast Theme
-Implementation-Version: 1.0.0
+Implementation-Title: Let It Happen Theme
+Implementation-Version: 1.0.1

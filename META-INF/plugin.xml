@@ -11,6 +11,6 @@
   <depends>com.intellij.modules.platform</depends>
   
   <extensions defaultExtensionNs="com.intellij">
-    <themeProvider id="com.letithappen.theme" path="/GlanceContrast.theme.json"/>
+    <themeProvider id="com.letithappen.theme" path="/LetItHappen.theme.json"/>
   </extensions>
 </idea-plugin>

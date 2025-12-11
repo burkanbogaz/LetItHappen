@@ -2,16 +2,17 @@
   "name": "Let it Happen",
   "dark": true,
   "author": "",
-  "editorScheme": "/Glance_Contrast.xml",
+  "editorScheme": "/LetItHappen.xml",
   "ui": {
     "*": {
       "background": "#1b1d28",
       "foreground": "#ccced3",
       "infoForeground": "#505570",
-      "selectionBackground": "#252836",
-      "selectionInactiveBackground": "#1b1d28",
-      "selectionBackgroundInactive": "#1b1d28",
+      "selectionBackground": "#2d3142",
+      "selectionInactiveBackground": "#252836",
+      "selectionBackgroundInactive": "#252836",
       "selectionForeground": "#e0e0e0",
+      "hoverBackground": "#252836",
       "disabledBackground": "#1b1d28",
       "inactiveBackground": "#1b1d28",
       "acceleratorForeground": "#e0e0e0",
@@ -22,6 +23,13 @@
       "focusColor": "#111219",
       "focusedBorderColor": "#ef8354",
       "separatorColor": "#1b1d28"
+    },
+    "List": {
+      "background": "#1b1d28",
+      "selectionBackground": "#2d3142",
+      "selectionInactiveBackground": "#252836",
+      "hoverBackground": "#252836",
+      "hoverInactiveBackground": "#252836"
     },
     "ActionButton": {
       "hoverBackground": "#252836",
@@ -64,8 +72,8 @@
     "ComboPopup.border": "1,1,1,1,191d27",
     "CompletionPopup": {
       "matchForeground": "#ef8354",
-      "selectionBackground": "#1b1d28",
-      "selectionInactiveBackground": "#1b1d28"
+      "selectionBackground": "#2d3142",
+      "selectionInactiveBackground": "#252836"
     },
     "Component": {
       "errorFocusColor": "#F77669",
@@ -144,7 +152,8 @@
     },
     "Plugins": {
       "disabledForeground": "#505570",
-      "lightSelectionBackground": "#1b1d28",
+      "lightSelectionBackground": "#2d3142",
+      "hoverBackground": "#252836",
       "tagBackground": "#404553",
       "tagForeground": "#ccced3",
       "Button": {
@@ -162,8 +171,8 @@
       },
       "SectionHeader.background": "#404553",
       "Tab": {
-        "selectedForeground": "#1b1d28",
-        "selectedBackground": "#1b1d28",
+        "selectedForeground": "#ccced3",
+        "selectedBackground": "#2d3142",
         "hoverBackground": "#252836"
       }
     },
@@ -196,7 +205,10 @@
       },
       "Tab": {
         "selectedForeground": "#ccced3",
-        "selectedBackground": "#1b1d28"
+        "selectedBackground": "#2d3142"
+      },
+      "List": {
+        "selectionBackground": "#2d3142"
       }
     },
     "SearchMatch": {
@@ -224,18 +236,19 @@
       "gridColor": "#505570",
       "lightSelectionInactiveForeground": "#ccced3",
       "lightSelectionForeground": "#ccced3",
-      "selectionBackground": "#1b1d28",
+      "selectionBackground": "#2d3142",
       "selectionInactiveForeground": "#ccced3",
-      "lightSelectionBackground": "#1b1d28",
-      "lightSelectionInactiveBackground": "#1b1d28"
+      "lightSelectionBackground": "#2d3142",
+      "lightSelectionInactiveBackground": "#252836",
+      "hoverBackground": "#252836"
     },
     "TextArea": {
       "background": "#1b1d28",
-      "selectionBackground": "#1b1d28"
+      "selectionBackground": "#2d3142"
     },
     "TextField": {
       "background": "#1b1d28",
-      "selectionBackground": "#1b1d28"
+      "selectionBackground": "#2d3142"
     },
     "ToggleButton": {
       "onForeground": "#ffffff",
@@ -266,7 +279,10 @@
       }
     },
     "Tree": {
-      "selectionBackground": "#1b1d28",
+      "background": "#1b1d28",
+      "selectionBackground": "#2d3142",
+      "selectionInactiveBackground": "#252836",
+      "hoverBackground": "#252836",
       "modifiedItemForeground": "#ef8354",
       "rowHeight": 20
     },
@@ -288,7 +304,9 @@
       }
     },
     "WelcomeScreen": {
-      "Projects.selectionInactiveBackground": "#1b1d28",
+      "Projects.selectionBackground": "#2d3142",
+      "Projects.selectionInactiveBackground": "#252836",
+      "Projects.hoverBackground": "#252836",
       "separatorColor": "#333947",
       "Details": {
         "background": "#1b1d28"
@@ -304,8 +322,10 @@
   "icons": {
     "ColorPalette": {
       "Checkbox.Background.Default.Dark": "#1b1d28",
-      "Checkbox.Border.Default.Dark": "#1b1d28",
-      "Checkbox.Foreground.Selected.Dark": "#ccced3",
+      "Checkbox.Border.Default.Dark": "#505570",
+      "Checkbox.Background.Selected.Dark": "#ef8354",
+      "Checkbox.Border.Selected.Dark": "#ef8354",
+      "Checkbox.Foreground.Selected.Dark": "#ffffff",
       "Checkbox.Focus.Wide.Dark": "#ef8354",
       "Checkbox.Focus.Thin.Default.Dark": "#ef8354",
       "Checkbox.Focus.Thin.Selected.Dark": "#ef8354",
