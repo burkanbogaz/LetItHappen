@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<idea-plugin>
+  <id>com.letithappen.theme</id>
+  <name>Let it Happen</name>
+  <version>1.0.0</version>
+  
+  <description>A refined dark theme with warm accents.</description>
+  
+  <idea-version since-build="232" until-build="253.*"/>
+  
+  <depends>com.intellij.modules.platform</depends>
+  
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="com.letithappen.theme" path="/GlanceContrast.theme.json"/>
+  </extensions>
+</idea-plugin>
